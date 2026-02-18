@@ -1,23 +1,25 @@
-import React from 'react'
+import React from "react";
 
-export const TodoList = () => {
+export const TodoList = ({ taskList, setTaskList }) => {
   return (
-    <div className='todoList'>
-        <div className="todos">
-            <div className="todo">
-                <div className="todoText">
-                    <span>01</span>
-                </div>
-                <div className="icons">
-                    <button>
-                        <i className="fa-solid fa-check"></i>
-                    </button>
-                    <button>
-                        <i className="fa-solid fa-trash"></i>
-                    </button>  
-                </div>
+    <div className="todoList">
+      <div className="todos">
+        {taskList.map((task, index) => (
+          <div className="todo" key={index}>
+            <div className="todoText">
+              <span>{task.text}</span>
             </div>
-        </div>
+            <div className="icons">
+              <button>
+                <i className="fa-solid fa-check"></i>
+              </button>
+              <button>
+                <i className="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
     </div>
-  )
-}
+  );
+};

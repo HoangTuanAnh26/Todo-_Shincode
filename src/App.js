@@ -1,3 +1,4 @@
+import { useState } from "react";
 import './App.css';
 import { InputForm } from './components/InputForm .jsx';
 import { Title } from './components/Title.jsx';
@@ -10,7 +11,7 @@ function App() {
     <div className="body">
       <Title />
       <InputForm taskList={taskList} setTaskList={setTaskList} />
-      <TodoList />
+      <TodoList taskList={taskList} setTaskList={setTaskList}/>
     </div>
   );
 }
