@@ -13,7 +13,8 @@ export const InputForm = ({taskList, setTaskList}) => {
         // たすくを追加する
         setTaskList([
             ...taskList,
-            {
+            {   
+                id: taskList.length,
                 text: inputTest
             }
         ]);
